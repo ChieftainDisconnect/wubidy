@@ -1,0 +1,82 @@
+{
+  "name": "adamant-exchangebot",
+  "version": "3.0.1",
+  "description": "Self-hosted anonymous crypto exchange bot that works directly in ADAMANT Messenger chats",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js",
+    "start:dev": "node app.js dev",
+    "clear": "node app.js dev clear_db",
+    "lint": "eslint .",
+    "lint:fix": "eslint . --fix",
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
+    "test": "jest",
+    "test:coverage": "jest --coverage"
+  },
+  "keywords": [
+    "adm",
+    "adamant",
+    "blockchain",
+    "messenger",
+    "bot",
+    "exchange",
+    "exchange bot",
+    "instant exchange",
+    "anonymous",
+    "self-hosted",
+    "non-custodial",
+    "crypto",
+    "cryptocurrency",
+    "bitcoin",
+    "btc",
+    "ethereum",
+    "eth",
+    "erc20",
+    "dash",
+    "InstantSend",
+    "doge",
+    "dogecoin",
+    "usdt",
+    "tether",
+    "usdc",
+    "usd coin",
+    "dai",
+    "xcn",
+    "onyxcoin"
+  ],
+  "author": "ADAMANT community developers <devs@adamant.im>, ADAMANT Foundation <devs@adamant.im>",
+  "license": "GPL-3.0",
+  "engines": {
+    "node": ">=22.13.0",
+    "npm": ">=10.0.0"
+  },
+  "dependencies": {
+    "adamant-api": "^3.2.0",
+    "axios": "^1.22.0",
+    "bitcoinjs-lib": "^7.0.5",
+    "ethers": "^6.18.0",
+    "jsonminify": "^0.4.2",
+    "mongodb": "^7.10.1"
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "eslint": "^10.17.0",
+    "eslint-config-prettier": "^10.2.0",
+    "globals": "^17.15.0",
+    "jest": "^30.5.2",
+    "prettier": "^3.10.3"
+  },
+  "overrides": {
+    "glob": "^14.0.6",
+    "minimatch": "^11.0.8"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Adamant-im/adamant-exchangebot.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Adamant-im/adamant-exchangebot/issues"
+  },
+  "homepage": "https://github.com/Adamant-im/adamant-exchangebot#readme"
+}
